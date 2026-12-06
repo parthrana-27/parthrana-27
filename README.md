@@ -1,33 +1,9 @@
-<div align="center">
-  <h1>Hi, I'm Parth Rana 👋</h1>
-  <p><strong>Full-Stack Developer • Creative Web & Mobile Builder • Problem Solver</strong></p>
-
-  <p>
-    <a href="https://parthhh.dev/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-parthhh.dev-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://leetcode.com/u/parth296/" target="_blank">
-      <img src="https://img.shields.io/badge/LeetCode-parth296-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-    </a>
-    <!-- Uncomment and update the badges below if you'd like to display LinkedIn or Email:
-    <a href="https://linkedin.com/in/YOUR-USERNAME" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:your.email@example.com">
-      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    -->
-  </p>
-</div>
-
----
-
-### 🚀 About Me
-
-- 💻 Building full-stack web apps, interactive 3D experiences, cross-platform mobile apps, and AI-powered tools.
-- 🌐 Check out my work and portfolio at **[parthhh.dev](https://parthhh.dev/)**.
-- 🧠 Practicing Data Structures & Algorithms on **[LeetCode](https://leetcode.com/u/parth296/)**.
-- 🤝 Open to collaborating on interesting software, AI, and web projects.
+<!-- breakout -->
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/breakout-contribution-graph.svg">
+    <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/breakout-contribution-graph.svg">
+</picture>
 
 ---
 
@@ -35,58 +11,52 @@
 
 **Languages**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Frameworks, Libraries & Tools**
+**AI & Machine Learning**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Frontend & 3D**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
+
+**Backend, Databases & Tools**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
 
 ---
 
-### 📌 Featured Projects
+### 📈 GitHub Contribution Graph
 
-| Project | Tech | Description |
-| :--- | :--- | :--- |
-| **[delivery-harmony-ai](https://github.com/parthrana-27/delivery-harmony-ai)** | `TypeScript` | AI-powered delivery & logistics application *(update with your 1-line summary)* |
-| **[SurveySync](https://github.com/parthrana-27/SurveySync)** | `Dart` | Offline Census & Demographic Data Collection Platform |
-| **[Planet-Earth](https://github.com/parthrana-27/Planet-Earth)** | `TypeScript` `Next.js` `Three.js` `GSAP` | Interactive 3D web experience exploring Three.js, Next.js, and GSAP animations |
-| **[devtrack](https://github.com/parthrana-27/devtrack)** | `Java` | Developer tracking application *(update with your 1-line summary)* |
-| **[Heart Disease Analysis Dashboard](https://github.com/parthrana-27/Heart-Disease-Analysis-Dashboard-in-PowerBI-INNOVATIVE-)** | `Power BI` | Interactive healthcare data analytics and visualization dashboard |
-
----
-
-### 📊 Stats & Activity
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=parthrana-27&show_icons=true&theme=tokyonight&hide_border=true" alt="Parth's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthrana-27&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://leetcode.com/u/parth296/">
-    <img src="https://leetcard.jacoblin.cool/parth296?theme=dark&font=Inter&ext=heatmap" alt="LeetCode Stats" />
-  </a>
-</div>
-
----
-
-### 🎮 Contribution Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/breakout-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/breakout-contribution-graph.svg">
-    <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/breakout-contribution-graph.svg">
-  </picture>
-</div>
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthrana-27&theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthrana-27&theme=default">
+    <img alt="Parth Rana GitHub contribution graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthrana-27&theme=default">
+</picture>
