@@ -53,10 +53,10 @@
 
 ---
 
-### 📈 GitHub Contribution Graph
+### 📈 Activity Overview
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthrana-27&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthrana-27&theme=default">
-    <img alt="Parth Rana GitHub contribution graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthrana-27&theme=default">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/activity-overview-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/activity-overview.svg">
+    <img alt="Parth Rana GitHub Activity Overview" src="https://raw.githubusercontent.com/parthrana-27/parthrana-27/output/activity-overview.svg">
 </picture>
